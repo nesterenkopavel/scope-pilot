@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "roles": {
+    "brand_strategist": { "cost": 55, "rate": 130 },
+    "art_director": { "cost": 60, "rate": 145 },
+    "senior_designer": { "cost": 42, "rate": 100 },
+    "project_manager": { "cost": 38, "rate": 85 }
+  }
+}

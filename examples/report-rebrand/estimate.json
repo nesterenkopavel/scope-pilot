@@ -1,0 +1,127 @@
+{
+  "project": "Example Retail rebrand",
+  "summary": "A phased brand engagement covering research and strategy, visual identity, guidelines, and digital applications.",
+  "tasks": [
+    {
+      "phase": "research_strategy",
+      "role": "brand_strategist",
+      "hours": 24.0,
+      "description": "Stakeholder interviews, category review, and positioning synthesis."
+    },
+    {
+      "phase": "research_strategy",
+      "role": "project_manager",
+      "hours": 6.0,
+      "description": "Kick-off, interview scheduling, and decision log."
+    },
+    {
+      "phase": "visual_identity",
+      "role": "art_director",
+      "hours": 40.0,
+      "description": "Creative direction, two visual routes, and design reviews."
+    },
+    {
+      "phase": "visual_identity",
+      "role": "senior_designer",
+      "hours": 70.0,
+      "description": "Identity system, typography, color, layout, and core applications."
+    },
+    {
+      "phase": "visual_identity",
+      "role": "project_manager",
+      "hours": 10.0,
+      "description": "Reviews, approvals, and production coordination."
+    },
+    {
+      "phase": "visual_identity",
+      "role": "senior_designer",
+      "hours": 24.0,
+      "description": "Packaging adaptation and print production files."
+    },
+    {
+      "phase": "guidelines",
+      "role": "senior_designer",
+      "hours": 32.0,
+      "description": "Guideline layout, usage rules, and template pages."
+    },
+    {
+      "phase": "guidelines",
+      "role": "art_director",
+      "hours": 8.0,
+      "description": "Creative review and final art direction sign-off."
+    },
+    {
+      "phase": "guidelines",
+      "role": "project_manager",
+      "hours": 8.0,
+      "description": "Asset collection, proofing, and handover."
+    },
+    {
+      "phase": "digital",
+      "role": "senior_designer",
+      "hours": 40.0,
+      "description": "Responsive UI templates and a component inventory."
+    },
+    {
+      "phase": "digital",
+      "role": "art_director",
+      "hours": 14.0,
+      "description": "Digital art direction and interaction review."
+    },
+    {
+      "phase": "digital",
+      "role": "project_manager",
+      "hours": 8.0,
+      "description": "Dependency tracking and developer handover."
+    }
+  ],
+  "phase_totals": [
+    {
+      "phase": "research_strategy",
+      "hours": 30.0,
+      "cost": 1548.0,
+      "price": 3630.0,
+      "share_pct": 10.56
+    },
+    {
+      "phase": "visual_identity",
+      "hours": 144.0,
+      "cost": 6728.0,
+      "price": 16050.0,
+      "share_pct": 50.7
+    },
+    {
+      "phase": "guidelines",
+      "hours": 48.0,
+      "cost": 2128.0,
+      "price": 5040.0,
+      "share_pct": 16.9
+    },
+    {
+      "phase": "digital",
+      "hours": 62.0,
+      "cost": 2824.0,
+      "price": 6710.0,
+      "share_pct": 21.83
+    }
+  ],
+  "risks": [
+    "The brief does not state the number of included revision rounds.",
+    "Stakeholder availability for reviews can extend the timeline.",
+    "Third-party fonts, photography, and licensing are not itemized.",
+    "Print specifications and dieline ownership must be confirmed before production."
+  ],
+  "assumptions": [
+    "Two consolidated revision rounds per deliverable.",
+    "One language and one primary market unless stated otherwise.",
+    "The client supplies existing research, product assets, and legal approvals.",
+    "Weekly review calls are included in project management hours."
+  ],
+  "total_hours": 284.0,
+  "total_cost": 13228.0,
+  "total_price": 31430.0,
+  "budget": 62000.0,
+  "currency": "USD",
+  "margin_at_price_pct": 57.91,
+  "margin_at_budget_pct": 78.66
+}
