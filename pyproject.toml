@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scope-pilot"
+version = "0.1.0"
+description = "AI brief-to-scope estimation and utilization tracking for creative teams."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Pavel Nesterenko" }]
+keywords = ["agency", "scoping", "estimation", "utilization", "xai", "grok", "fastapi"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "openai>=1.40",
+  "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+scope-pilot = "scope_pilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scope_pilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
