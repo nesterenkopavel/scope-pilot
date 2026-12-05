@@ -83,6 +83,51 @@ scope-pilot serve
 Open `http://127.0.0.1:8000` for the dashboard. The database defaults to
 `data/scope-pilot.sqlite`; pass `--db` to use another file.
 
+## Sample Output
+
+```text
+$ scope-pilot estimate examples/brief-rebrand.md --name "Example Retail rebrand" \
+    --client "Example Retail" --budget 62000 --offline --out out/rebrand
+Summary:  A phased brand engagement covering research and strategy, visual identity, guidelines, and digital applications.
+Hours:    284
+Cost:     USD 13,228.00
+Price:    USD 31,430.00
+Budget:   USD 62,000.00
+Margin:   78.7% at budget
+
+Scope risks:
+  - The brief does not state the number of included revision rounds.
+  - Stakeholder availability for reviews can extend the timeline.
+  - Third-party fonts, photography, and licensing are not itemized.
+  - Print specifications and dieline ownership must be confirmed before production.
+
+Project ID: example-retail-rebrand-f15e99
+Output:     out/rebrand
+```
+
+After logging six hours of senior designer time, `status` compares the plan with
+actuals:
+
+```text
+$ scope-pilot status example-retail-rebrand-f15e99
+Project:  Example Retail rebrand (example-retail-rebrand-f15e99)
+Client:   Example Retail
+Budget:   USD 62,000.00
+Planned:  284 h / USD 13,228.00
+Actual:   6 h / USD 252.00
+Burn:     0.4%
+Forecast: 78.7% projected margin
+
+Phases:
+  Research & Strategy       0.0 / 30.0    h    0.0% burn
+  Visual Identity           6.0 / 144.0   h    3.8% burn
+  Guidelines                0.0 / 48.0    h    0.0% burn
+  Digital                   0.0 / 62.0    h    0.0% burn
+```
+
+The suffix in the project id is generated per project; copy the id printed by
+your own `estimate` run.
+
 ## Connecting xAI / Grok
 
 ```bash
