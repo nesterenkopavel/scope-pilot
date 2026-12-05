@@ -1,13 +1,19 @@
 # scope-pilot
 
-AI brief-to-scope estimation and utilization tracking for creative and branding
-teams. It turns a client brief into a phased estimate, then tracks logged hours
-against that plan and shows the burn rate and projected margin in real time.
+Detailed brief decomposition and team utilization tracking for creative and
+branding teams. It turns an ambiguous client brief into a phased scope with role
+hours, risks, and assumptions, then tracks logged time against that plan and
+shows the burn rate and projected margin in real time.
 
 The estimator uses an OpenAI-compatible model (xAI `grok-3` / `grok-3-mini` by
 default) to decompose the brief. The tracker is deterministic: SQLite for
 projects and time entries, a rate card for cost, and explicit formulas for burn
 and margin.
+
+Use scope-pilot when the brief is still ambiguous and the team needs a detailed,
+reviewable plan plus ongoing tracking of actual hours. For a fast,
+catalog-based number in a presale or tender response, use
+[presale-estimator](https://github.com/nesterenkopavel/presale-estimator).
 
 ## The problem
 
